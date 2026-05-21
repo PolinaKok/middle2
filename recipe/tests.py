@@ -21,3 +21,8 @@ class RecipeAppTests(TestCase):
         category_dict = dict(self.category)
         self.assertEqual(category_dict['name'], "Desserts")
         self.assertIn('id', category_dict)
+    
+    def test_recipe_creation(self):
+        self.assertEqual(self.recipe.title, "Apple Pie")
+        self.assertEqual(str(self.recipe), "Apple Pie")
+        self.assertEqual(self.recipe.category, self.category)
